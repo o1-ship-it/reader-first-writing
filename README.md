@@ -1,5 +1,9 @@
 # Reader-First Writing
 
+> [!IMPORTANT]
+> **本项目已迁移至 [o1-ship-it/skills](https://github.com/o1-ship-it/skills)，后续维护和发布均在新仓库进行。** 本仓库已归档，以下说明仅供查阅旧版。
+> [新版使用说明](https://github.com/o1-ship-it/skills/blob/main/skills/reader-first-writing/README.md) · [最新发布](https://github.com/o1-ship-it/skills/releases/latest)
+
 **读者第一次读到这里，凭什么知道下一句为什么出现？**
 
 一个适用于中文和英文的写作 Skill。用它审阅课程报告、技术说明、学位论文和科研论文，找出读者必须自己补上的那一步，再决定该改写、调整顺序，还是把证据缺口留给作者。

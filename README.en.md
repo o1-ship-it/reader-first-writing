@@ -1,5 +1,9 @@
 # Reader-First Writing
 
+> [!IMPORTANT]
+> **This project has moved to [o1-ship-it/skills](https://github.com/o1-ship-it/skills).** This repository is archived for reference. The instructions below describe the legacy version.
+> [Current documentation](https://github.com/o1-ship-it/skills/blob/main/skills/reader-first-writing/README.en.md) · [Latest release](https://github.com/o1-ship-it/skills/releases/latest)
+
 [中文](README.md) · [Skill](SKILL.md) · [Research guide](references/research.md) · [Worked edits](references/examples.md) · [Try six review cases](CHECKS.md)
 
 A writing skill for reports, technical explanations, theses and research papers. It reads the draft in its own language, looking for the first place where the reader must supply a missing idea.
